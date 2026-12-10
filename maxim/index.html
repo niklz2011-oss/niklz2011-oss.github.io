@@ -1,0 +1,507 @@
+<!doctype html><html lang="ru"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Максим · бег</title><meta name="robots" content="noindex,nofollow"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Бег"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#0f9d8f"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><script>try{var c=document.createElement("canvas");c.width=c.height=180;var x=c.getContext("2d");x.fillStyle="#0f9d8f";x.fillRect(0,0,180,180);x.fillStyle="#fff";x.textAlign="center";x.font="bold 76px Arial,sans-serif";x.fillText("10",90,104);x.font="bold 26px Arial,sans-serif";x.fillText("км",90,150);var l=document.createElement("link");l.rel="apple-touch-icon";l.href=c.toDataURL("image/png");document.head.appendChild(l);}catch(e){}</script></head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f2f5f6; --surface:#ffffff; --ink:#132026; --muted:#5b6b72; --line:#dbe3e6;
+  --accent:#0f9d8f; --accent-ink:#ffffff; --warm:#e0702f; --q:#d9534f; --long:#2f6fb0; --easy:#3a9d5d; --core:#8a6bbf;
+  --font-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --font-body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; --r:12px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e1517; --surface:#172124; --ink:#e6eef0; --muted:#94a6ac; --line:#29373b;
+  --accent:#2ec4b3; --accent-ink:#0b1416; --warm:#f08a4b; --q:#ef6b66; --long:#5d9ae0; --easy:#5cc27f; --core:#ab8fe0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1517; --surface:#172124; --ink:#e6eef0; --muted:#94a6ac; --line:#29373b;
+  --accent:#2ec4b3; --accent-ink:#0b1416; --warm:#f08a4b; --q:#ef6b66; --long:#5d9ae0; --easy:#5cc27f; --core:#ab8fe0; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;margin:0;
+  padding:0 max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:760px;margin:0 auto}
+h1,h2,h3{font-family:var(--font-display);margin:0;letter-spacing:.01em;text-wrap:balance}
+h2{font-size:1.55rem;margin-bottom:.4rem} h3{font-size:1.2rem}
+.muted{color:var(--muted)}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:max(14px,env(safe-area-inset-top,0px))}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand h1{font-size:2rem;line-height:1}
+.goal{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:8px;padding:4px 10px;background:var(--surface)}
+.goal .n{font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--accent);line-height:1}
+.goal .t{font-size:.75rem;line-height:1.2}
+nav.tabs{display:flex;gap:2px;margin-top:12px;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav.tabs button{font:600 .93rem var(--font-body);background:none;border:0;color:var(--muted);padding:10px 11px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main section{padding-top:16px;display:grid;gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.label{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.btn{font:600 .93rem var(--font-body);border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.day{border-left:5px solid var(--c,var(--easy))}
+.day .when{font-size:.8rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.day .title{font-family:var(--font-display);font-size:1.45rem;font-weight:700;line-height:1.15;margin:2px 0 6px}
+.day .how{margin:0 0 8px}
+.alt{background:color-mix(in srgb,var(--warm) 12%,transparent);border-radius:8px;padding:8px 10px;font-size:.9rem;margin-bottom:10px}
+.alt b{color:var(--warm)}
+details.polar{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:10px;font-size:.9rem}
+details.polar summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+tr.cur td{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--c);color:#fff}
+.done{font-size:.82rem;color:var(--easy);font-weight:600}
+form.rep{display:grid;gap:10px;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.choice{display:flex;gap:6px;flex-wrap:wrap}
+.choice button{font:500 .86rem var(--font-body);border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);padding:6px 11px;cursor:pointer}
+.choice button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+textarea,input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+textarea{min-height:60px}
+label.f{display:grid;gap:4px;font-size:.84rem;color:var(--muted);font-weight:500}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.ex{border:1px solid var(--line);border-radius:var(--r);padding:10px;background:var(--bg);display:grid;gap:6px;align-content:start}
+.ex .pic{background:var(--surface);border-radius:8px;display:flex;justify-content:center;padding:6px 0}
+.ex .nm{font-weight:600} .ex .dose{font-size:.84rem;font-weight:600;color:var(--accent)} .ex .cue{font-size:.84rem;color:var(--muted)}
+.fig{width:100%;max-width:170px;height:auto;display:block}
+.fig polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fig .nr{stroke:var(--ink)} .fig .far{stroke:color-mix(in srgb,var(--ink) 40%,var(--surface))}
+.fig .gnd{stroke:var(--line);stroke-width:2} .fig .hd{fill:var(--ink)}
+.fig .ar{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.zones{display:grid;gap:8px}
+.zone{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;border-radius:10px;padding:10px 12px;background:var(--bg)}
+.zone .z{font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--c)}
+ol.steps{margin:0;padding-left:20px} ol.steps li{margin:6px 0}
+.toast{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:10px;font-size:.9rem;z-index:20}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Максим · бег</h1>
+      <div class="goal"><div class="n" id="daysLeft">—</div><div class="t"><strong>дней до старта</strong><br><span class="muted" id="goalLine">10 км · цель 59:00</span></div></div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Разделы">
+      <button role="tab" data-tab="week" aria-selected="true">Неделя</button>
+      <button role="tab" data-tab="plan" aria-selected="false">План</button>
+      <button role="tab" data-tab="races" aria-selected="false">Старты</button>
+      <button role="tab" data-tab="ex" aria-selected="false">Упражнения</button>
+      <button role="tab" data-tab="zones" aria-selected="false">Пульс и темп</button>
+      <button role="tab" data-tab="help" aria-selected="false">Как пользоваться</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-week" role="tabpanel">
+      <div class="card">
+        <div class="label" id="wkLabel">Неделя</div>
+        <h2 id="wkTitle" style="margin:2px 0 4px">Эта неделя</h2>
+        <p class="muted" id="wkNote" style="margin:0"></p>
+      </div>
+      <div id="days" style="display:grid;gap:12px"></div>
+      <div class="card">
+        <h3>Мои дни на следующую неделю</h3>
+        <p class="muted" style="margin:4px 0 10px;font-size:.9rem">Отметь, в какие дни сможешь бегать, — тренер поставит тренировки под них. Можно просто ответить боту в Telegram, когда он спросит в пятницу.</p>
+        <div class="choice" id="nextDays"></div>
+        <label class="f" style="margin-top:10px">Комментарий (необязательно)<input id="nextNote" placeholder="например: в субботу только утром"></label>
+        <div class="row" style="margin-top:10px"><button class="btn primary" id="sendDays" type="button">Отправить тренеру</button></div>
+      </div>
+    </section>
+
+    <section id="tab-plan" role="tabpanel" hidden>
+      <div class="card">
+        <h2>План на 15 недель</h2>
+        <p class="muted" style="margin:0">Методика 80/20: примерно 80% времени — лёгкий бег по пульсу, 20% — работа в зоне 3. Каждая 4-я неделя — разгрузка. Подробная неделя появляется во вкладке «Неделя».</p>
+      </div>
+      <div class="card" style="padding:0;overflow-x:auto">
+        <table><thead><tr><th>Нед.</th><th>Даты</th><th>Этап</th><th>Км</th><th>Длительная</th><th>Работа</th></tr></thead><tbody id="planBody"></tbody></table>
+      </div>
+    </section>
+
+    <section id="tab-races" role="tabpanel" hidden>
+      <div class="card">
+        <h2>Мои старты</h2>
+        <div id="raceList"></div>
+      </div>
+      <div class="card">
+        <h3>Добавить старт</h3>
+        <p class="muted" style="margin:4px 0 10px;font-size:.9rem">Заявка уйдёт тренеру в Telegram — он добавит старт в план и учтёт его в тренировках.</p>
+        <div class="grid2">
+          <label class="f">Название<input id="rName" placeholder="Забег …"></label>
+          <label class="f">Дата<input id="rDate" type="date"></label>
+          <label class="f">Дистанция<select id="rDist"><option>5 км</option><option selected>10 км</option><option>21,1 км</option><option>42,2 км</option><option>другая</option></select></label>
+          <label class="f">Цель по времени<input id="rGoal" placeholder="например 58:30"></label>
+          <label class="f">Важность<select id="rMain"><option value="Главный">Главный</option><option value="Подводящий" selected>Подводящий</option><option value="Просто пробежать">Просто пробежать</option></select></label>
+        </div>
+        <div class="row" style="margin-top:10px"><button class="btn primary" id="sendRace" type="button">Отправить тренеру</button></div>
+      </div>
+    </section>
+
+    <section id="tab-ex" role="tabpanel" hidden>
+      <div class="card">
+        <h2>Силовая</h2>
+        <p style="margin:0 0 8px"><strong>Рекомендация на неделю:</strong> 2 силовые. <strong>Вторник</strong> — зал по программе тренера. <strong>Четверг</strong> — облегчённая в зале <em>или</em> дома со своим весом, по самочувствию и времени. Не накануне длительной.</p>
+        <p class="muted" style="margin:0 0 10px;font-size:.88rem">Устал, был стресс — бери облегчённую или домашнюю, это нормально. Последние 5 дней перед стартом — без силовой.</p>
+        <div class="choice" id="exPick" role="tablist" aria-label="Вариант силовой"></div>
+      </div>
+      <div id="ex-coach" class="exset">
+        <div class="card"><h3>Зал · программа тренера</h3>
+          <p class="muted" style="margin:4px 0 0;font-size:.9rem">≈ 70–80 мин. 2 подхода, отдых 2 минуты после каждого подхода. Вес с запасом: последние 2–3 повтора тяжело, техника чистая.</p></div>
+        <div class="ex-grid" id="coachLegs"></div>
+        <div class="card"><h3>Корпус (программа тренера)</h3>
+          <p class="muted" style="margin:4px 0 0;font-size:.9rem">Больше вариативности: каждый раз 3–4 упражнения из списка.</p></div>
+        <div class="ex-grid" id="coachCore"></div>
+      </div>
+      <div id="ex-light" class="exset" hidden>
+        <div class="card"><h3>Зал · облегчённая · 45 мин</h3>
+          <p class="muted" style="margin:4px 0 0;font-size:.9rem">Чередуй А и Б по неделям. Разминка 8 мин (велосипед/эллипс + 10 приседаний и 10 выпадов). Отдых 60–90 с. Меньше нагрузки на спину: гантели в руках вместо грифа на плечах. Всё легко — +2,5–5 кг в следующий раз; в разгрузочные недели (4, 8, 12) — по 1 подходу.</p></div>
+        <h3 style="margin:4px 0 0">Вариант А</h3>
+        <div class="ex-grid" id="gymA"></div>
+        <h3 style="margin:4px 0 0">Вариант Б</h3>
+        <div class="ex-grid" id="gymB"></div>
+        <div class="card"><h3>Корпус</h3><p class="muted" style="margin:4px 0 0;font-size:.9rem">В конце — 3 упражнения из списка по 2 подхода, каждый раз разные.</p></div>
+        <div class="ex-grid" id="gymCore"></div>
+      </div>
+      <div id="ex-home" class="exset" hidden>
+        <div class="card"><h3>Дома · свой вес · 30 мин</h3>
+          <p class="muted" style="margin:4px 0 0;font-size:.9rem">Нужны только стул и ступенька. Сначала ноги — 2 круга, отдых 60 с между кругами; потом корпус. Медленно, без рывков, дыхание не задерживать.</p></div>
+        <div class="ex-grid" id="homeLegs"></div>
+        <div class="card"><h3>Корпус и спина</h3></div>
+        <div class="ex-grid" id="exList"></div>
+      </div>
+    </section>
+
+    <section id="tab-zones" role="tabpanel" hidden>
+      <div class="card">
+        <h2>Пульс и темп</h2>
+        <p class="muted" style="margin:0 0 10px">Макс. пульс ≈ 178–185 (по формуле и твоей десятке). Если пульс на часах скачет — надень часы плотнее, на палец выше косточки, и ориентируйся на дыхание: лёгкий бег — это когда можешь говорить фразами. Точнее всего — с нагрудным датчиком (Polar H9/H10).</p>
+        <div class="zones" id="zones"></div>
+      </div>
+      <div class="card">
+        <h3>Темп на 10 км</h3>
+        <table><tbody>
+          <tr><td>Сейчас (1:05:00)</td><td><strong>6:30</strong> /км</td></tr>
+          <tr><td>Цель (59:00)</td><td><strong>5:54</strong> /км</td></tr>
+          <tr><td>Интервалы сейчас</td><td>≈ 6:00 /км</td></tr>
+          <tr><td>Лёгкий бег</td><td>по пульсу, обычно 8:00–8:45 /км — это нормально</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section id="tab-help" role="tabpanel" hidden>
+      <div class="card">
+        <h2>Как пользоваться</h2>
+        <ol class="steps">
+          <li><strong>Один раз:</strong> подключи Telegram-бота тренера — <a href="https://t.me/claude_nik_coach_bot?start=maxim" target="_blank" rel="noopener">открыть бота</a> и нажать «Start». Через него уходят отчёты и вопросы.</li>
+          <li><strong>Иконка на телефоне:</strong> открой эту страницу в Safari → «Поделиться» → «На экран „Домой“».</li>
+          <li><strong>Каждую неделю</strong> во вкладке «Неделя» появляются тренировки с пульсом, временем и вариантом «Если устал».</li>
+          <li><strong>Если устал или был тяжёлый день</strong> — смело выбирай вариант «Если устал». Это часть плана, а не провал.</li>
+          <li><strong>После тренировки</strong> нажми «Отчитаться»: отметь, что сделал, как самочувствие, и отправь в Telegram боту (в окне выбора чата выбери @claude_nik_coach_bot).</li>
+          <li><strong>В пятницу</strong> бот спросит, в какие дни ты бежишь на следующей неделе. Ответь просто: «пн ср пт вс». Или отправь дни из вкладки «Неделя».</li>
+          <li><strong>Новый старт</strong> — вкладка «Старты» → «Добавить старт».</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Как перенести тренировку на часы Polar Vantage M</h3>
+        <ol class="steps">
+          <li>Открой приложение <strong>Polar Flow</strong> на телефоне (или flow.polar.com на компьютере).</li>
+          <li>Вкладка с календарём/дневником → <strong>«+» → «Цель тренировки»</strong> → тип <strong>«Поэтапная»</strong> (фазы).</li>
+          <li>Добавь фазы как в карточке «Для Polar Flow» у тренировки: название, длительность, пульс. Для повторов используй «Повторить».</li>
+          <li>Сохрани, выбери дату и синхронизируй часы с телефоном.</li>
+          <li>На часах перед стартом: <strong>Тренировка → цели тренировки / избранное</strong> → выбери сегодняшнюю → «Начать». Часы будут подсказывать фазы и пульс.</li>
+        </ol>
+        <p class="muted" style="font-size:.85rem;margin:8px 0 0">Если переносить лень — просто беги по пульсу из карточки, это главное.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script type="application/json" id="planData">{"weeks": [[1, "База", 25, "70 мин легко", "Только лёгкий бег + 6×20 с ускорений в пятницу"], [2, "База", 27, "75 мин легко", "Фартлек 8×1 мин в зоне 3 / 2 мин легко"], [3, "База", 29, "80 мин легко", "Фартлек 10×1 мин в зоне 3 / 2 мин легко"], [4, "Разгрузка", 23, "65 мин легко", "Только ускорения 6×20 с"], [5, "База", 30, "80 мин легко", "5×3 мин в зоне 3 / 2 мин трусцой"], [6, "Развитие", 32, "85 мин легко", "5×3 мин в зоне 3; ускорения 6×20 с"], [7, "Развитие", 34, "90 мин легко", "4×4 мин в зоне 3 / 3 мин трусцой; ускорения"], [8, "Разгрузка", 27, "70 мин легко", "6×1 мин в зоне 3"], [9, "Развитие", 35, "90 мин легко", "5×4 мин в зоне 3; 20 мин прогрессивно"], [10, "Развитие", 36, "95 мин легко", "6×3 мин в зоне 3; лёгкий с быстрым финишем 10 мин"], [11, "Развитие", 38, "95 мин легко", "5×1 км в темпе 5:50; 3×8 мин в пороговом темпе"], [12, "Разгрузка", 30, "Контрольные 5 км (цель ≤ 28:30)", "4×1 км в темпе 5:50"], [13, "Специфика", 38, "90 мин легко", "3×2 км в темпе 5:55; 6×800 м в темпе 5:40"], [14, "Подводка", 32, "75 мин легко", "5×1 км в темпе 5:50; ускорения"], [15, "Старт", 18, "вс 14.03 — СТАРТ 10 км, цель 59:00", "ср 3×1 км в темпе 5:50; пт 20 мин + 4 ускорения"]], "week": {"w": 1, "dates": "30.11 – 06.12", "note": "Входим в план спокойно: весь бег лёгкий, по пульсу. 4 пробежки + 2 силовые: вторник — зал, четверг — облегчённая или дома.", "days": [{"d": "2026-11-30", "t": "Лёгкий бег 35 мин", "kind": "easy", "how": "Весь бег в зоне 1: пульс 120–135, можно говорить фразами. Темп не важен — если пульс растёт, замедлись или перейди на шаг на 30 с.", "alt": "25 мин легко или 30–40 мин быстрой ходьбы.", "polar": [["Разминка", "5 мин", "пульс до 125"], ["Основная", "25 мин", "пульс 120–135"], ["Заминка", "5 мин", "шаг / трусца"]]}, {"d": "2026-12-02", "t": "Лёгкий бег 40 мин + кор", "kind": "easy", "how": "Бег в зоне 1 (пульс 120–135). После — упражнения для кора и спины, 15 мин (вкладка «Упражнения»).", "alt": "30 мин легко, кор — по самочувствию.", "polar": [["Разминка", "5 мин", "пульс до 125"], ["Основная", "30 мин", "пульс 120–135"], ["Заминка", "5 мин", "шаг / трусца"]]}, {"d": "2026-12-04", "t": "Лёгкий 35 мин + 6 ускорений", "kind": "q", "how": "30 мин в зоне 1, затем 6 раз по 20 с свободно-быстро (не спринт, расслабленно, по ровному), между ними 1:40 шагом или трусцой.", "alt": "30 мин легко без ускорений.", "polar": [["Разминка", "10 мин", "пульс до 125"], ["Основная", "20 мин", "пульс 120–135"], ["Ускорение ×6", "20 с", "быстро, свободно"], ["Отдых ×6", "1:40", "шаг / трусца"], ["Заминка", "5 мин", "шаг"]]}, {"d": "2026-12-06", "t": "Длительная 70 мин", "kind": "long", "how": "Ровно в зоне 1 (пульс 120–135) от начала до конца. Вода с собой, если теплее +15. Первые 10 мин — совсем медленно.", "alt": "50 мин легко.", "polar": [["Разминка", "10 мин", "пульс до 125"], ["Основная", "55 мин", "пульс 120–135"], ["Заминка", "5 мин", "шаг"]]}, {"d": "2026-12-01", "t": "Силовая · зал (программа тренера)", "kind": "core", "rest": true, "how": "Вкладка «Упражнения» → «Зал · тренер». Первая неделя — веса на 20% легче привычных.", "alt": "Облегчённая в зале (45 мин) или дома со своим весом (30 мин).", "polar": []}, {"d": "2026-12-03", "t": "Силовая · облегчённая или дома", "kind": "core", "rest": true, "how": "Выбери сам: «Зал · облегчённая» (вариант А, 45 мин) или «Дома · свой вес» (30 мин). Вкладка «Упражнения».", "alt": "15 мин кора дома или просто отдых.", "polar": []}]}, "races": [{"name": "Забег на 10 км (уточнить)", "date": "2027-03-14", "dist": "10 км", "goal": "59:00", "main": true}]}</script>
+<script>
+(() => {
+  const BOT = "claude_nik_coach_bot";
+  const DATA = JSON.parse(document.getElementById("planData").textContent);
+  const DAY = 86400000, START = new Date(2026, 10, 30);
+  const el = id => document.getElementById(id);
+  const fromIso = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+  const dd = d => `${String(d.getDate()).padStart(2,"0")}.${String(d.getMonth()+1).padStart(2,"0")}`;
+  const WD = ["вс","пн","вт","ср","чт","пт","сб"], WDL = ["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"];
+  const today = new Date(); const t0 = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  const store = { get(k){ try { return JSON.parse(localStorage.getItem(k) || "null"); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+  function toast(t){ const d = Object.assign(document.createElement("div"), {className:"toast", textContent:t}); document.body.append(d); setTimeout(() => d.remove(), 2600); }
+  function sendTg(text){
+    const url = "https://t.me/share/url?url=" + encodeURIComponent("https://t.me/" + BOT) + "&text=" + encodeURIComponent(text);
+    try { navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {}); } catch(e) {}
+    window.open(url, "_blank", "noopener");
+    toast("Выбери чат @" + BOT + " и отправь. Текст также скопирован.");
+  }
+
+  // шапка
+  const main = DATA.races.find(r => r.main) || DATA.races[0];
+  if (main) { const rd = fromIso(main.date); el("daysLeft").textContent = Math.max(0, Math.round((rd - t0)/DAY)); el("goalLine").textContent = `${main.dist} · цель ${main.goal} · ${dd(rd)}`; }
+
+  // вкладки
+  const TABS = ["week","plan","races","ex","zones","help"];
+  function show(t){ if (!TABS.includes(t)) t = "week"; document.querySelectorAll("nav.tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === t))); TABS.forEach(x => el("tab-"+x).hidden = x !== t); }
+  document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => { location.hash = b.dataset.tab; show(b.dataset.tab); }));
+  window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+
+  // неделя
+  const W = DATA.week, KIND = {easy:["Лёгкий","var(--easy)"], q:["Работа","var(--q)"], long:["Длительная","var(--long)"], core:["Кор","var(--core)"]};
+  el("wkLabel").textContent = `Неделя ${W.w} из ${DATA.weeks.length}`;
+  el("wkTitle").textContent = W.dates;
+  el("wkNote").textContent = W.note;
+  const reported = store.get("reported") || {};
+  el("days").replaceChildren(...[...W.days].sort((a,b) => a.d.localeCompare(b.d)).map(x => {
+    const d = fromIso(x.d), k = KIND[x.kind] || KIND.easy, key = x.d + "|" + x.t;
+    const c = document.createElement("div"); c.className = "card day"; c.style.setProperty("--c", k[1]);
+    const head = document.createElement("div"); head.className = "row"; head.style.justifyContent = "space-between";
+    head.append(Object.assign(document.createElement("div"), {className:"when", textContent: `${WDL[d.getDay()]}, ${dd(d)}` + (+d === +t0 ? " · сегодня" : "")}));
+    const b = Object.assign(document.createElement("span"), {className:"badge", textContent:k[0]}); b.style.setProperty("--c", k[1]); head.append(b);
+    c.append(head, Object.assign(document.createElement("div"), {className:"title", textContent:x.t}), Object.assign(document.createElement("p"), {className:"how", textContent:x.how}));
+    const FEEL = {easy:"Без пульса: можешь говорить полными предложениями, дыхание спокойное (3:3), ощущение 3–4 из 10.", long:"Без пульса: весь бег «разговорный», 3–4 из 10; к концу можно устать, но дыхание не сбивается.", q:"Без пульса: лёгкая часть — разговорный темп; ускорения — быстро и расслабленно, 8 из 10, не спринт.", core:""};
+    if (FEEL[x.kind]) c.append(Object.assign(document.createElement("p"), {className:"muted", textContent:FEEL[x.kind], style:"font-size:.88rem;margin:-2px 0 8px"}));
+    if (x.alt) { const a = document.createElement("div"); a.className = "alt"; a.append(Object.assign(document.createElement("b"), {textContent:"Если устал: "}), document.createTextNode(x.alt)); c.append(a); }
+    if (x.polar && x.polar.length) {
+      const det = document.createElement("details"); det.className = "polar";
+      det.append(Object.assign(document.createElement("summary"), {textContent:"Для Polar Flow (фазы)"}));
+      const tb = document.createElement("table"); tb.innerHTML = "<thead><tr><th>Фаза</th><th>Длительность</th><th>Цель</th></tr></thead>";
+      const body = document.createElement("tbody"); x.polar.forEach(p => { const tr = document.createElement("tr"); p.forEach(v => tr.append(Object.assign(document.createElement("td"), {textContent:v}))); body.append(tr); });
+      tb.append(body); det.append(tb); c.append(det);
+    }
+    const row = document.createElement("div"); row.className = "row";
+    const rb = Object.assign(document.createElement("button"), {type:"button", className:"btn", textContent:"Отчитаться"});
+    const st = Object.assign(document.createElement("span"), {className:"done", textContent: reported[key] ? "✓ отчёт отправлен" : ""});
+    row.append(rb, st); c.append(row);
+    rb.addEventListener("click", () => {
+      if (c.querySelector("form.rep")) return;
+      const f = document.createElement("form"); f.className = "rep";
+      const pick = (label, opts) => { const w = document.createElement("div"); w.append(Object.assign(document.createElement("div"), {className:"label", textContent:label})); const ch = document.createElement("div"); ch.className = "choice"; let v = null; opts.forEach(o => { const bt = Object.assign(document.createElement("button"), {type:"button", textContent:o}); bt.setAttribute("aria-pressed","false"); bt.addEventListener("click", () => { v = o; [...ch.children].forEach(z => z.setAttribute("aria-pressed", String(z === bt))); }); ch.append(bt); }); w.append(ch); f.append(w); return () => v; };
+      const g1 = pick("Как прошло", ["По плану","Вариант «Если устал»","Частично","Не бегал"]);
+      const g2 = pick("Самочувствие", ["Отлично","Нормально","Тяжело","Очень тяжело"]);
+      const g3 = pick("Что-то болит?", ["Нет","Спина","Колени","Другое"]);
+      const extra = document.createElement("div"); extra.className = "grid2";
+      const km = Object.assign(document.createElement("input"), {placeholder:"км (необязательно)", inputMode:"decimal"});
+      const hr = Object.assign(document.createElement("input"), {placeholder:"средний пульс", inputMode:"numeric"});
+      extra.append(km, hr); f.append(extra);
+      const note = Object.assign(document.createElement("textarea"), {placeholder:"Пара слов: как ощущения, что мешало, погода…"}); f.append(note);
+      const send = Object.assign(document.createElement("button"), {type:"submit", className:"btn primary", textContent:"Отправить в Telegram"});
+      const r2 = document.createElement("div"); r2.className = "row"; r2.append(send); f.append(r2);
+      f.addEventListener("submit", ev => {
+        ev.preventDefault();
+        const text = `#отчёт Максим\n${WD[d.getDay()]} ${dd(d)} · ${x.t}\nКак прошло: ${g1() || "—"}\nСамочувствие: ${g2() || "—"}\nБоль: ${g3() || "—"}` + (km.value ? `\nКм: ${km.value}` : "") + (hr.value ? `\nПульс: ${hr.value}` : "") + (note.value.trim() ? `\nКомментарий: ${note.value.trim()}` : "");
+        sendTg(text); reported[key] = Date.now(); store.set("reported", reported); st.textContent = "✓ отчёт отправлен"; f.remove();
+      });
+      c.append(f);
+    });
+    return c;
+  }));
+  // дни на следующую неделю
+  const nd = new Set(); ["пн","вт","ср","чт","пт","сб","вс"].forEach(n => { const b = Object.assign(document.createElement("button"), {type:"button", textContent:n}); b.setAttribute("aria-pressed","false"); b.addEventListener("click", () => { nd.has(n) ? nd.delete(n) : nd.add(n); b.setAttribute("aria-pressed", String(nd.has(n))); }); el("nextDays").append(b); });
+  el("sendDays").addEventListener("click", () => {
+    if (!nd.size) { toast("Отметь хотя бы один день"); return; }
+    const order = ["пн","вт","ср","чт","пт","сб","вс"], ns = new Date(START.getTime() + W.w*7*DAY), ne = new Date(ns.getTime() + 6*DAY);
+    sendTg(`#дни Максим\nНеделя ${dd(ns)}–${dd(ne)}: ${order.filter(x => nd.has(x)).join(" ")}` + (el("nextNote").value.trim() ? `\n${el("nextNote").value.trim()}` : ""));
+  });
+
+  // план
+  el("planBody").replaceChildren(...DATA.weeks.map(([w, ph, km, lg, q]) => {
+    const a = new Date(START.getTime() + (w-1)*7*DAY), b = new Date(a.getTime() + 6*DAY);
+    const tr = document.createElement("tr"); if (w === W.w) tr.className = "cur";
+    [String(w), `${dd(a)}–${dd(b)}`, ph, String(km), lg, q].forEach(v => tr.append(Object.assign(document.createElement("td"), {textContent:v})));
+    return tr;
+  }));
+
+  // старты
+  el("raceList").replaceChildren(...[...DATA.races].sort((a,b) => a.date.localeCompare(b.date)).map(r => {
+    const d = document.createElement("div"); d.style.cssText = "padding:8px 0;border-bottom:1px solid var(--line)";
+    d.append(Object.assign(document.createElement("div"), {textContent: `${dd(fromIso(r.date))}.${fromIso(r.date).getFullYear()} · ${r.name}`, style:"font-weight:600"}),
+             Object.assign(document.createElement("div"), {className:"muted", textContent: `${r.dist} · цель ${r.goal}` + (r.main ? " · главный старт" : "")}));
+    return d;
+  }));
+  el("sendRace").addEventListener("click", () => {
+    const n = el("rName").value.trim(), dt = el("rDate").value;
+    if (!n || !dt) { toast("Укажи название и дату"); return; }
+    sendTg(`#старт Максим\n${n}\nДата: ${dd(fromIso(dt))}.${fromIso(dt).getFullYear()}\nДистанция: ${el("rDist").value}\nЦель: ${el("rGoal").value.trim() || "—"}\nВажность: ${el("rMain").value}`);
+  });
+
+  // упражнения (фигуры)
+  const pt = a => a.join(",");
+  const ln = (cls, w, ...ps) => ps.every(Boolean) ? `<polyline class="${cls}" stroke-width="${w}" points="${ps.map(pt).join(" ")}"/>` : "";
+  const BODY = p => {
+    const SK = "#e3a982", SK2 = "#c4875f", SHIRT = "#14b3a3", SHORTS = "#1d2f57", SHOE = "#ff6b1a", SHOE2 = "#c4500f", HAIR = "#6b5646";
+    const mix = (a, b, t) => [a[0] + (b[0]-a[0])*t, a[1] + (b[1]-a[1])*t].map(v => +v.toFixed(1));
+    const L = (col, w, ...ps) => ps.every(Boolean) ? `<polyline stroke="${col}" stroke-width="${w}" points="${ps.map(pt).join(" ")}"/>` : "";
+    const ux = p.hd[0] - p.n[0], uy = p.hd[1] - p.n[1], ul = Math.hypot(ux, uy) || 1, th = Math.atan2(uy/ul, ux/ul);
+    const hair = Array.from({length: 11}, (_, i) => { const a = th - Math.PI/2 + Math.PI*i/10; return `${(p.hd[0] + 9.6*Math.cos(a)).toFixed(1)},${(p.hd[1] + 9.6*Math.sin(a)).toFixed(1)}`; }).join(" ");
+    return [
+      L(SK2, 7, p.n, p.fe, p.fh),
+      L(SK2, 10, p.h, p.fk, p.fa), p.fk ? L(SHORTS, 12, p.h, mix(p.h, p.fk, .45)) : "", L(SHOE2, 6, p.fa, p.ft),
+      L(SK, 7, mix(p.h, p.n, .85), p.n),
+      L(SHIRT, 17, p.h, mix(p.h, p.n, .92)),
+      `<circle cx="${p.h[0]}" cy="${p.h[1]}" r="8" fill="${SHORTS}"/>`,
+      `<circle cx="${p.hd[0]}" cy="${p.hd[1]}" r="9" fill="${SK}"/><polygon points="${hair}" fill="${HAIR}"/>`,
+      L(SK, 11, p.h, p.k, p.a), L(SHORTS, 13, p.h, mix(p.h, p.k, .45)), L(SHOE, 7, p.a, p.t),
+      L(SK, 7.5, p.n, p.e, p.hn),
+    ].join("");
+  };
+  const SV = (p, post = "") => `<svg viewBox="0 0 160 120" class="fig" aria-hidden="true"><line x1="4" y1="113" x2="156" y2="113" class="gnd"/>${BODY(p)}${post}</svg>`;
+  const upA = (x, y1, y2) => `<polyline class="ar" points="${x},${y1} ${x},${y2}"/><polyline class="ar" points="${x-5},${y2+6} ${x},${y2} ${x+5},${y2+6}"/>`;
+  const EX = [
+    ["«Птица-собака»","2 × 8 на сторону","На четвереньках вытяни вперёд руку и назад противоположную ногу, задержись на 2 с. Спина ровная, таз не качается.",
+      SV({hd:[40,64], n:[56,72], h:[102,74], k:[100,108], a:[128,110], t:[134,108], e:[36,70], hn:[16,68], fe:[58,92], fh:[58,110], fk:[124,72], fa:[146,70], ft:[152,66]})],
+    ["«Мёртвый жук»","2 × 8 на сторону","Лёжа на спине, руки вверх, ноги под 90°. Медленно опусти противоположные руку и ногу, поясница прижата к полу.",
+      SV({hd:[18,104], n:[32,104], h:[80,104], k:[80,80], a:[102,80], t:[106,74], e:[36,82], hn:[38,62], fe:[28,84], fh:[16,70], fk:[104,98], fa:[128,94], ft:[134,90]})],
+    ["Ягодичный мост","2 × 12","Лёжа на спине, стопы на полу. Подними таз за счёт ягодиц, задержись на 2 с, опусти. Без прогиба в пояснице.",
+      SV({hd:[16,102], n:[30,104], h:[74,84], k:[100,70], a:[104,104], t:[116,108], fk:[98,73], fa:[102,104], ft:[114,108], e:[46,109], hn:[62,110], fe:[44,107], fh:[58,108]}, upA(74,104,92))],
+    ["Планка","3 × 20–40 с","Локти под плечами, тело — прямая линия. Можно с колен. Дыши ровно.",
+      SV({hd:[20,80], n:[32,86], h:[82,92], k:[108,98], a:[132,103], t:[136,110], fk:[108,96], fa:[132,101], ft:[136,108], e:[32,108], hn:[16,108], fe:[36,108], fh:[20,108]})],
+    ["Боковая планка","2 × 15–30 с на сторону","Опора на локоть и ребро стопы (или колено). Таз не провисает.",
+      SV({hd:[20,74], n:[34,82], h:[84,92], k:[112,99], a:[138,105], t:[142,110], fk:[112,96], fa:[138,101], ft:[144,104], e:[34,108], hn:[50,108], fe:[36,62], fh:[38,44]})],
+    ["Баланс на одной ноге","2 × 30 с на ногу","Стой на одной ноге, колено слегка согнуто. Помогает устойчивости при беге.",
+      SV({hd:[79,20], n:[78,32], h:[78,63], k:[79,86], a:[78,106], t:[92,108], fk:[98,72], fa:[94,94], ft:[104,96], e:[94,46], hn:[106,54], fe:[64,46], fh:[52,54]})],
+  ];
+  const BAR = (x1, x2, y) => `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="#6b7a80" stroke-width="3" stroke-linecap="round"/><rect x="${x1-4}" y="${y-9}" width="6" height="18" rx="2" fill="#e0702f"/><rect x="${x2-2}" y="${y-9}" width="6" height="18" rx="2" fill="#e0702f"/>`;
+  const PLATE = (x, y, r = 9) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#e0702f"/><circle cx="${x}" cy="${y}" r="2.5" fill="#1d2f57"/>`;
+  const DBL = (x, y) => `<rect x="${x-8}" y="${y-2.5}" width="16" height="5" rx="2" fill="#e0702f"/><rect x="${x-10}" y="${y-5}" width="4" height="10" rx="1" fill="#e0702f"/><rect x="${x+6}" y="${y-5}" width="4" height="10" rx="1" fill="#e0702f"/>`;
+  const EQ = (d) => `<g fill="none" stroke="#8a9aa0" stroke-width="2.5" stroke-linecap="round">${d}</g>`;
+  const SVp = (p, pre = "", post = "") => `<svg viewBox="0 0 160 120" class="fig" aria-hidden="true"><line x1="4" y1="113" x2="156" y2="113" class="gnd"/>${pre}${BODY(p)}${post}</svg>`;
+  const arrows = (out) => out
+    ? `<polyline class="ar" points="96,60 84,60"/><polyline class="ar" points="89,55 84,60 89,65"/><polyline class="ar" points="112,60 124,60"/><polyline class="ar" points="119,55 124,60 119,65"/>`
+    : `<polyline class="ar" points="84,60 96,60"/><polyline class="ar" points="91,55 96,60 91,65"/><polyline class="ar" points="124,60 112,60"/><polyline class="ar" points="117,55 112,60 117,65"/>`;
+  const STEPUP = {hd:[88,14], n:[85,26], h:[78,56], k:[102,54], a:[100,78], t:[114,80], fk:[72,80], fa:[60,100], ft:[68,108], e:[88,42], hn:[89,58], fe:[83,42], fh:[82,58]};
+  const LUNGE = {hd:[78,28], n:[76,40], h:[72,72], k:[98,74], a:[97,104], t:[110,108], fk:[58,100], fa:[36,104], ft:[28,110], e:[78,56], hn:[79,72], fe:[73,56], fh:[72,72]};
+  const SEATED = {hd:[68,30], n:[66,44], h:[70,84], k:[104,84], a:[106,108], t:[116,110], fk:[102,86], fa:[104,108], ft:[114,110], e:[80,66], hn:[86,82], fe:[76,68], fh:[82,84]};
+  const SEAT = EQ(`<rect x="56" y="88" width="46" height="7" rx="2"/><line x1="58" y1="40" x2="58" y2="90"/><line x1="78" y1="95" x2="78" y2="112"/>`);
+  const GYM_A = [
+    ["Ягодичный мост с блином 10 кг","15 × 2","Лопатки на скамье, блин на бёдрах. Поднимай таз за счёт ягодиц до прямой линии плечи–колени, наверху пауза 1 с.",
+      SVp({hd:[26,66], n:[40,74], h:[84,72], k:[110,74], a:[112,106], t:[124,110], fk:[108,76], fa:[110,106], ft:[122,110], e:[58,80], hn:[78,70], fe:[56,82], fh:[76,72]}, EQ(`<rect x="12" y="76" width="40" height="8" rx="2"/><line x1="18" y1="84" x2="18" y2="112"/><line x1="46" y1="84" x2="46" y2="112"/>`), PLATE(84,64,10))],
+    ["Зашагивание на тумбу с гантелями","10 на каждую ногу × 2","Гантели в руках вместо грифа на плечах — легче держать равновесие. Толкайся пяткой верхней ноги, опускайся медленно.",
+      SVp(STEPUP, EQ(`<rect x="88" y="82" width="52" height="30" rx="3"/>`), DBL(89,60))],
+    ["Жим платформы ногами","50–70 кг · 12–15 × 2","Поясница прижата к спинке. Колени не выпрямляй до щелчка и не своди внутрь.",
+      SVp({hd:[30,50], n:[42,62], h:[66,92], k:[94,66], a:[118,74], t:[122,62], fk:[92,70], fa:[116,78], ft:[120,66], e:[58,84], hn:[70,96], fe:[54,86], fh:[66,98]}, EQ(`<line x1="24" y1="56" x2="58" y2="100"/><line x1="58" y1="100" x2="80" y2="100"/><line x1="122" y1="50" x2="134" y2="94"/><line x1="70" y1="100" x2="70" y2="112"/>`))],
+    ["Сгибание ног на тренажёре","15 × 2","Лёжа, валик над пятками. В верхней точке колени под 90°, вниз — медленно, 2–3 с.",
+      SVp({hd:[24,70], n:[38,76], h:[90,76], k:[118,76], a:[120,48], t:[128,44], fk:[116,78], fa:[116,50], ft:[124,46], e:[34,90], hn:[24,92], fe:[40,92], fh:[30,94]}, EQ(`<rect x="14" y="84" width="126" height="7" rx="2"/><line x1="40" y1="91" x2="40" y2="112"/><line x1="120" y1="91" x2="120" y2="112"/><circle cx="124" cy="56" r="5"/>`))],
+    ["Икроножные на тренажёре","35 кг · 15–20 × 2","Носки на краю, пятки свободно. Вверх — пауза — медленно вниз ниже уровня платформы.",
+      SVp({hd:[92,12], n:[91,24], h:[90,55], k:[90,77], a:[91,92], t:[80,96], fk:[86,77], fa:[86,92], ft:[76,96], e:[84,30], hn:[86,22], fe:[98,30], fh:[96,22]}, EQ(`<rect x="30" y="96" width="54" height="16" rx="2"/><rect x="78" y="14" width="28" height="8" rx="3"/><line x1="120" y1="10" x2="120" y2="112"/><line x1="106" y1="18" x2="120" y2="18"/>`), upA(140,104,74))],
+  ];
+  const GYM_B = [
+    ["Выход вверх из выпада с гантелями","10 на каждую ногу × 2","Спина ровная, корпус чуть вперёд, упор на переднюю ногу. Колено над стопой — должен быть виден носок.",
+      SVp(LUNGE, "", DBL(79,74))],
+    ["Гоблет-присед","12 × 2","Гиря или гантель у груди вместо штанги на спине. Колени по носкам, спина ровная, глубина — пока спина не округляется.",
+      SVp({hd:[88,44], n:[82,57], h:[64,86], k:[92,80], a:[82,106], t:[96,108], fk:[88,82], fa:[78,106], ft:[92,108], e:[94,72], hn:[96,62], fe:[90,72], fh:[92,62]}, "", `<circle cx="101" cy="64" r="8" fill="#e0702f"/>`)],
+    ["Сведение + разведение ног","по 20 × 1–2, подряд","Сидя в тренажёре: сначала сведение, сразу за ним разведение. Медленно, с паузой 1 с в конце движения.",
+      SVp(SEATED, SEAT, arrows(false))],
+    ["Подъём на носок у шведской стенки","гантель 10 кг · 15 на ногу × 2","На одной ноге, носок на перекладине, свободной рукой держись. Полная амплитуда, медленно.",
+      SVp({hd:[92,12], n:[91,24], h:[90,55], k:[90,77], a:[91,92], t:[80,96], fk:[82,74], fa:[74,86], ft:[66,88], e:[94,40], hn:[95,56], fe:[100,32], fh:[118,30]}, EQ(`<line x1="122" y1="8" x2="122" y2="112"/><line x1="146" y1="8" x2="146" y2="112"/><line x1="122" y1="30" x2="146" y2="30"/><line x1="122" y1="60" x2="146" y2="60"/><line x1="122" y1="90" x2="146" y2="90"/><rect x="30" y="96" width="54" height="16" rx="2"/>`), DBL(96,58))],
+    ["Гиперэкстензия","12 × 2","Сначала без веса. Поднимайся только до прямой линии тела — не выше, без прогиба. Блин к груди — когда 2 × 15 даются легко.",
+      SVp({hd:[34,60], n:[46,64], h:[82,72], k:[108,84], a:[132,96], t:[138,104], fk:[106,86], fa:[130,98], ft:[136,106], e:[56,76], hn:[50,68], fe:[52,78], fh:[46,70]}, EQ(`<line x1="70" y1="80" x2="96" y2="74"/><line x1="82" y1="80" x2="96" y2="112"/><circle cx="136" cy="104" r="5"/><line x1="96" y1="112" x2="140" y2="112"/>`))],
+  ];
+  const GYMCORE = [
+    ["Подъём коленей в упоре на локтях","10–12 × 2","Спина прижата к спинке, поднимай согнутые колени к груди, опускай медленно. Легко — выпрямляй ноги.",
+      SVp({hd:[66,28], n:[64,40], h:[64,76], k:[90,64], a:[96,90], t:[104,92], fk:[88,67], fa:[94,92], ft:[102,94], e:[78,54], hn:[92,52], fe:[74,56], fh:[88,54]}, EQ(`<rect x="52" y="24" width="6" height="74" rx="2"/><line x1="62" y1="58" x2="100" y2="58"/><line x1="56" y1="98" x2="56" y2="112"/>`))],
+    ["Скручивания на наклонной скамье","12–15 × 2","Подбородок к груди, скручивайся, а не «складывайся». Без блина, пока 2 × 15 не станут лёгкими.",
+      SVp({hd:[88,48], n:[80,58], h:[62,90], k:[98,74], a:[122,70], t:[132,64], fk:[96,76], fa:[120,72], ft:[130,66], e:[90,68], hn:[88,58], fe:[86,70], fh:[84,60]}, EQ(`<line x1="20" y1="100" x2="132" y2="70"/><line x1="40" y1="96" x2="40" y2="112"/><line x1="120" y1="74" x2="120" y2="112"/>`))],
+    ["Боковая планка","20–30 с на сторону × 2","Вместо наклонов с блином: те же косые мышцы, но без нагрузки на поясницу. Можно с колен.",
+      SVp({hd:[20,74], n:[34,82], h:[84,92], k:[112,99], a:[138,105], t:[142,110], fk:[112,96], fa:[138,101], ft:[144,104], e:[34,108], hn:[50,108], fe:[36,62], fh:[38,44]})],
+    ["Pallof press (антиротация)","10 на сторону × 2","Резина или трос сбоку на уровне груди. Выпрямляй руки вперёд и не давай корпусу развернуться.",
+      SVp({hd:[71,20], n:[70,32], h:[70,63], k:[78,86], a:[82,106], t:[94,108], fk:[64,86], fa:[60,106], ft:[72,108], e:[88,40], hn:[106,40], fe:[86,44], fh:[104,44]}, EQ(`<rect x="146" y="20" width="7" height="92" rx="2"/>`), `<line x1="106" y1="42" x2="146" y2="36" stroke="#8a9aa0" stroke-width="2" stroke-dasharray="4 3"/>`)],
+    ["Тяга верхнего блока","12 × 2","Вместо подтягиваний (пока). Тяни к верху груди, лопатки вниз и назад, без раскачки. Подтягивания — с резиной или в гравитроне.",
+      SVp({hd:[68,30], n:[66,44], h:[70,84], k:[104,84], a:[106,108], t:[116,110], fk:[102,86], fa:[104,108], ft:[114,110], e:[58,40], hn:[66,16], fe:[80,40], fh:[76,16]}, EQ(`<rect x="56" y="88" width="46" height="7" rx="2"/><line x1="78" y1="95" x2="78" y2="112"/><line x1="50" y1="12" x2="92" y2="12" stroke-width="4"/><line x1="71" y1="4" x2="71" y2="12"/>`))],
+    ["Отжимания от скамьи","10–12 × 2 (+ касание плеча)","Руки на скамье — легче, чем от пола; со временем опускай опору. Тело прямое. Вариант: наверху коснись рукой противоположного плеча.",
+      SVp({hd:[42,48], n:[54,56], h:[104,84], k:[124,96], a:[140,106], t:[146,110], fk:[122,98], fa:[138,108], ft:[144,112], e:[52,70], hn:[48,80], fe:[60,70], fh:[56,80]}, EQ(`<rect x="34" y="82" width="34" height="7" rx="2"/><line x1="40" y1="89" x2="40" y2="112"/><line x1="62" y1="89" x2="62" y2="112"/>`))],
+  ];
+  const COACH_LEGS = [
+    ["Ягодичный мост с блином 10 кг","15–20 × 2","Лопатки на скамье, блин на бёдрах. Поднимай таз за счёт ягодиц до прямой линии плечи–колени.",
+      SVp({hd:[26,66], n:[40,74], h:[84,72], k:[110,74], a:[112,106], t:[124,110], fk:[108,76], fa:[110,106], ft:[122,110], e:[58,80], hn:[78,70], fe:[56,82], fh:[76,72]}, EQ(`<rect x="12" y="76" width="40" height="8" rx="2"/><line x1="18" y1="84" x2="18" y2="112"/><line x1="46" y1="84" x2="46" y2="112"/>`), PLATE(84,64,10))],
+    ["Зашагивание на тумбу с грифом","10 на ногу × 2","Вся стопа на тумбе, толкайся пяткой верхней ноги, задней не помогай. Опускайся медленно.",
+      SVp({hd:[88,14], n:[85,26], h:[78,56], k:[102,54], a:[100,78], t:[114,80], fk:[72,80], fa:[60,100], ft:[68,108], e:[74,34], hn:[78,24], fe:[96,34], fh:[94,24]}, EQ(`<rect x="88" y="82" width="52" height="30" rx="3"/>`), BAR(56,116,24))],
+    ["Выход вверх из выпада (гриф + 2 × 10 кг)","10 на ногу × 2","Спина ровная, корпус чуть вперёд, упор на переднюю ногу. Важно видеть свой носок!",
+      SVp({hd:[78,28], n:[76,40], h:[72,72], k:[98,74], a:[97,104], t:[110,108], fk:[58,100], fa:[36,104], ft:[28,110], e:[66,46], hn:[68,38], fe:[88,46], fh:[86,38]}, "", BAR(46,108,38))],
+    ["Приседания со штангой 15+15 кг","15–20 × 2","Гриф на трапециях, колени по носкам, спина ровная. Почувствуешь поясницу — замени на жим ногами.",
+      SVp({hd:[90,44], n:[80,55], h:[62,86], k:[90,80], a:[80,106], t:[94,108], fk:[86,82], fa:[76,106], ft:[90,108], e:[68,68], hn:[74,54], fe:[64,66], fh:[70,53]}, "", BAR(46,112,54))],
+    ["Сгибание ног (голень) на тренажёре","20 × 2","Колени под 90° в верхней точке. Вниз — медленно.",
+      SVp({hd:[24,70], n:[38,76], h:[90,76], k:[118,76], a:[120,48], t:[128,44], fk:[116,78], fa:[116,50], ft:[124,46], e:[34,90], hn:[24,92], fe:[40,92], fh:[30,94]}, EQ(`<rect x="14" y="84" width="126" height="7" rx="2"/><line x1="40" y1="91" x2="40" y2="112"/><line x1="120" y1="91" x2="120" y2="112"/><circle cx="124" cy="56" r="5"/>`))],
+    ["Жим платформы ногами","50–80 кг × 2","Не выгибай колени! Поясница прижата к спинке, колени не до щелчка.",
+      SVp({hd:[30,50], n:[42,62], h:[66,92], k:[94,66], a:[118,74], t:[122,62], fk:[92,70], fa:[116,78], ft:[120,66], e:[58,84], hn:[70,96], fe:[54,86], fh:[66,98]}, EQ(`<line x1="24" y1="56" x2="58" y2="100"/><line x1="58" y1="100" x2="80" y2="100"/><line x1="122" y1="50" x2="134" y2="94"/><line x1="70" y1="100" x2="70" y2="112"/>`))],
+    ["Сведение ног","52,5 кг · 30 × 2","Медленно, пауза 1 с в конце.", SVp(SEATED, SEAT, arrows(false))],
+    ["Разведение ног на тренажёре","30 × 2","Без рывков, спина у спинки.", SVp(SEATED, SEAT, arrows(true))],
+    ["Икроножные на тренажёре","35 кг · 20 × 2","Вверх — пауза — медленно вниз.",
+      SVp({hd:[92,12], n:[91,24], h:[90,55], k:[90,77], a:[91,92], t:[80,96], fk:[86,77], fa:[86,92], ft:[76,96], e:[84,30], hn:[86,22], fe:[98,30], fh:[96,22]}, EQ(`<rect x="30" y="96" width="54" height="16" rx="2"/><rect x="78" y="14" width="28" height="8" rx="3"/><line x1="120" y1="10" x2="120" y2="112"/><line x1="106" y1="18" x2="120" y2="18"/>`), upA(140,104,74))],
+    ["Подъём на носках у шведской стенки","10 кг на каждую ногу · ~20 на ногу × 1","Полная амплитуда, медленно, свободной рукой держись.",
+      SVp({hd:[92,12], n:[91,24], h:[90,55], k:[90,77], a:[91,92], t:[80,96], fk:[82,74], fa:[74,86], ft:[66,88], e:[94,40], hn:[95,56], fe:[100,32], fh:[118,30]}, EQ(`<line x1="122" y1="8" x2="122" y2="112"/><line x1="146" y1="8" x2="146" y2="112"/><line x1="122" y1="30" x2="146" y2="30"/><line x1="122" y1="60" x2="146" y2="60"/><line x1="122" y1="90" x2="146" y2="90"/><rect x="30" y="96" width="54" height="16" rx="2"/>`), DBL(96,58))],
+  ];
+  const COACH_CORE = [
+    ["Гиперэкстензия с блином","10–15 × 2","До прямой линии тела — не выше, без прогиба.",
+      SVp({hd:[34,60], n:[46,64], h:[82,72], k:[108,84], a:[132,96], t:[138,104], fk:[106,86], fa:[130,98], ft:[136,106], e:[56,76], hn:[50,68], fe:[52,78], fh:[46,70]}, EQ(`<line x1="70" y1="80" x2="96" y2="74"/><line x1="82" y1="80" x2="96" y2="112"/><circle cx="136" cy="104" r="5"/><line x1="96" y1="112" x2="140" y2="112"/>`), PLATE(50,72,8))],
+    ["Пресс на наклонной скамье с блином","10–15 × 2","Скручивайся, без рывков.",
+      SVp({hd:[88,48], n:[80,58], h:[62,90], k:[98,74], a:[122,70], t:[132,64], fk:[96,76], fa:[120,72], ft:[130,66], e:[90,68], hn:[88,58], fe:[86,70], fh:[84,60]}, EQ(`<line x1="20" y1="100" x2="132" y2="70"/><line x1="40" y1="96" x2="40" y2="112"/><line x1="120" y1="74" x2="120" y2="112"/>`), PLATE(88,62,7))],
+    ["Подъём ног на локтях на тренажёре","10–15 × 2","Спина прижата к спинке, опускай медленно.",
+      SVp({hd:[66,28], n:[64,40], h:[64,76], k:[90,74], a:[116,74], t:[122,70], fk:[88,77], fa:[114,77], ft:[120,73], e:[78,54], hn:[92,52], fe:[74,56], fh:[88,54]}, EQ(`<rect x="52" y="24" width="6" height="74" rx="2"/><line x1="62" y1="58" x2="100" y2="58"/><line x1="56" y1="98" x2="56" y2="112"/>`))],
+    ["Наклоны в бок с блином 10 кг","12–15 на сторону × 2","Медленно, только в сторону. Тянет поясницу — пропусти.",
+      SVp({hd:[64,22], n:[70,34], h:[78,62], k:[80,86], a:[80,106], t:[90,108], fk:[74,86], fa:[72,106], ft:[82,108], e:[74,52], hn:[76,70], fe:[62,50], fh:[60,66]}, "", PLATE(76,78,9) + `<path class="ar" d="M44 30 Q 40 50 52 62"/>`)],
+    ["Подтягивания","сколько получится × 2","Можно с резиной или в гравитроне.",
+      SVp({hd:[80,24], n:[80,36], h:[80,68], k:[84,90], a:[80,108], t:[88,110], fk:[78,90], fa:[74,108], ft:[82,110], e:[64,30], hn:[66,12], fe:[96,30], fh:[94,12]}, EQ(`<line x1="40" y1="10" x2="120" y2="10" stroke-width="4"/>`))],
+    ["Подъём прямых ног в висе","8–12 × 2","Без раскачки. Тяжело для поясницы — сгибай колени.",
+      SVp({hd:[80,24], n:[80,36], h:[80,68], k:[104,68], a:[128,66], t:[134,60], fk:[104,71], fa:[128,69], ft:[134,63], e:[72,24], hn:[72,10], fe:[88,24], fh:[88,10]}, EQ(`<line x1="40" y1="8" x2="120" y2="8" stroke-width="4"/>`))],
+    ["Отжимания, ноги на опоре (+ касание плеча)","8–12 × 2","Тело прямое. Наверху поочерёдно коснись рукой противоположного плеча.",
+      SVp({hd:[32,80], n:[46,86], h:[96,72], k:[116,72], a:[134,72], t:[142,68], fk:[116,74], fa:[134,74], ft:[142,70], e:[48,100], hn:[48,112], fe:[58,98], fh:[50,88]}, EQ(`<rect x="112" y="76" width="40" height="36" rx="3"/>`))],
+  ];
+  const HOME_LEGS = [
+    ["Присед на стул","12–15 × 2","Садись на стул, едва касаясь, и вставай. Колени по носкам, спина ровная.",
+      SVp({hd:[88,44], n:[82,57], h:[64,86], k:[92,80], a:[82,106], t:[96,108], fk:[88,82], fa:[78,106], ft:[92,108], e:[102,62], hn:[118,60], fe:[98,64], fh:[114,62]}, EQ(`<rect x="38" y="88" width="32" height="6" rx="2"/><line x1="40" y1="94" x2="40" y2="112"/><line x1="68" y1="94" x2="68" y2="112"/><line x1="40" y1="60" x2="40" y2="94"/>`))],
+    ["Выпады назад","10 на ногу × 2","Шаг назад, колено задней ноги к полу, вес на передней пятке. Держись за стену, если нужно.",
+      SVp({hd:[78,28], n:[76,40], h:[72,72], k:[98,74], a:[97,104], t:[110,108], fk:[58,100], fa:[36,104], ft:[28,110], e:[82,56], hn:[84,72], fe:[72,56], fh:[70,72]})],
+    ["Зашагивание на ступеньку","12 на ногу × 2","Ступенька или устойчивая скамья. Толкайся пяткой, опускайся медленно.",
+      SVp({hd:[88,14], n:[85,26], h:[78,56], k:[102,54], a:[100,78], t:[114,80], fk:[72,80], fa:[60,100], ft:[68,108], e:[88,42], hn:[89,58], fe:[83,42], fh:[82,58]}, EQ(`<rect x="88" y="82" width="52" height="30" rx="3"/>`))],
+    ["Подъём на носок одной ноги","15 на ногу × 2","На ступеньке, пятка свободна, держись за перила. Вверх 2 с — пауза — вниз 3 с.",
+      SVp({hd:[92,12], n:[91,24], h:[90,55], k:[90,77], a:[91,92], t:[80,96], fk:[82,74], fa:[74,86], ft:[66,88], e:[94,40], hn:[95,56], fe:[100,32], fh:[118,30]}, EQ(`<rect x="30" y="96" width="54" height="16" rx="2"/><line x1="120" y1="20" x2="120" y2="112"/>`), upA(140,104,74))],
+  ];
+  const card = ([t, dose, cue, svg]) => {
+    const d = document.createElement("div"); d.className = "ex";
+    const pic = document.createElement("div"); pic.className = "pic"; pic.innerHTML = svg; // статичный SVG из кода страницы
+    d.append(pic, Object.assign(document.createElement("div"), {className:"nm", textContent:t}), Object.assign(document.createElement("div"), {className:"dose", textContent:dose}), Object.assign(document.createElement("div"), {className:"cue", textContent:cue}));
+    return d;
+  };
+  el("coachLegs").replaceChildren(...COACH_LEGS.map(card));
+  el("coachCore").replaceChildren(...COACH_CORE.map(card));
+  el("homeLegs").replaceChildren(...HOME_LEGS.map(card));
+  const SETS = [["coach","Зал · тренер"],["light","Зал · облегчённая"],["home","Дома · свой вес"]];
+  const pickSet = id => { SETS.forEach(([k]) => el("ex-" + k).hidden = k !== id); [...el("exPick").children].forEach(b => b.setAttribute("aria-pressed", String(b.dataset.k === id))); store.set("exset", id); };
+  SETS.forEach(([k, n]) => { const b = Object.assign(document.createElement("button"), {type:"button", textContent:n}); b.dataset.k = k; b.addEventListener("click", () => pickSet(k)); el("exPick").append(b); });
+  pickSet(store.get("exset") || "coach");
+  el("gymA").replaceChildren(...GYM_A.map(card));
+  el("gymB").replaceChildren(...GYM_B.map(card));
+  el("gymCore").replaceChildren(...GYMCORE.map(card));
+  el("exList").replaceChildren(...EX.map(([t, dose, cue, svg]) => {
+    const d = document.createElement("div"); d.className = "ex";
+    const pic = document.createElement("div"); pic.className = "pic"; pic.innerHTML = svg; // статичный SVG из кода страницы
+    d.append(pic, Object.assign(document.createElement("div"), {className:"nm", textContent:t}), Object.assign(document.createElement("div"), {className:"dose", textContent:dose}), Object.assign(document.createElement("div"), {className:"cue", textContent:cue}));
+    return d;
+  }));
+
+  // зоны
+  const Z = [["Зона 1","120–135","Лёгкий бег и длительная — 80% времени.","Говоришь полными предложениями, можно дышать носом. Ритм дыхания 3 шага вдох / 3 шага выдох. Ощущение 3–4 из 10: «могу бежать так час и больше».","var(--easy)"],
+             ["Зона 2","136–155","«Серая зона» — в 80/20 почти не используем.","Только короткие фразы, дыхание заметно чаще (2:2). Ощущение 5–6 из 10. Если оказался тут на лёгком беге — замедлись.","var(--warm)"],
+             ["Зона 3","156–170","Отрезки и фартлек.","Можешь сказать 1–2 слова, дыхание частое и глубокое. Ощущение 7–8 из 10: тяжело, но держишь до конца отрезка, не «в ноль».","var(--q)"]];
+  el("zones").replaceChildren(...Z.map(([z, hr, t, feel, c]) => { const d = document.createElement("div"); d.className = "zone"; d.style.setProperty("--c", c);
+    const body = document.createElement("div");
+    body.append(Object.assign(document.createElement("div"), {textContent:`пульс ${hr} · ${t}`, style:"font-weight:600;font-size:.9rem"}),
+                Object.assign(document.createElement("div"), {className:"muted", textContent:"Без пульса: " + feel, style:"font-size:.88rem;margin-top:2px"}));
+    d.append(Object.assign(document.createElement("div"), {className:"z", textContent:z}), body); return d; }));
+  const tips = document.createElement("div"); tips.className = "card";
+  tips.innerHTML = "<h3>Если пульсу не веришь</h3>";
+  const ul = document.createElement("ul"); ul.style.cssText = "margin:6px 0 0;padding-left:18px";
+  ["Тест разговором: на лёгком беге скажи вслух пару предложений. Получается без сбивки — темп правильный.",
+   "Нос: если можешь бежать, дыша только носом, — это точно зона 1.",
+   "Шкала 1–10: лёгкий бег 3–4, отрезки 7–8, ускорения 8 — но коротко и расслабленно.",
+   "В горку держи усилие, а не темп: замедлись, дыхание не должно срываться.",
+   "Пульс внезапно 180 на лёгком беге, а дышишь спокойно — это сбой датчика, верь дыханию."].forEach(t => ul.append(Object.assign(document.createElement("li"), {textContent:t})));
+  tips.append(ul); el("tab-zones").insertBefore(tips, el("tab-zones").children[1]);
+
+  show(location.hash.slice(1));
+})();
+</script>
+
+</body></html>
